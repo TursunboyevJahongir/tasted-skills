@@ -185,6 +185,11 @@ AI videoni shunchaki taxmin qilmaydi: ovozni matnga o'giradi (`Whisper`) va ayna
 
 </details>
 
+### 22. [ui-microinteractions](reviews/ui-ux/ui-microinteractions.md) — Tugma, tab, sheet va menyularga taktil mikro-animatsiya va native sezgi berish
+`✅ Ishlatyapman` · **Sifat:** `9.0/10` · **Ishda kerak bo'lishi:** `8.0/10` · **Turi:** Skill ([ui-microinteractions](skills/ui-microinteractions/SKILL.md)) · **Sana:** `2026-12-10` dan
+
+Web va Expo / React Native ekranlariga barmoq tekkan lahzada reaksiya (`onPressIn` / `:active`), sirpanuvchi tab pill'i, sakramaydigan `tabular-nums` hisoblagichlar, gesture swipe-back, detent bottom sheet, tiered haptics va toza menu/settings sayqalini (konsentrik burchaklar, inline toggle) qo'shadi: [impeccable](reviews/ui-ux/impeccable.md) va [animate-expo](reviews/mobile/animate-expo.md) bilan ziddiyatsiz ishlaydi, desktop-only effektlar pointer-gate bilan ajratilgan va `reduced-motion` majburiy.
+
 ---
 
 ## Yo'nalishlar bo'yicha
@@ -534,7 +539,7 @@ Yuqoridagi barcha sinovlar va raqamlarning 7 yo'nalish bo'yicha to'liq qiyosiy j
   - ✅ [**agent-desktop**](reviews/developer-tools/agent-desktop.md): har qanday veb-sayt va macOS dasturida kodni o'zgartirmasdan fonda ishlaydi (`~5–10x` kam token).
   - 🔄 [**vercel-labs/ui**](reviews/web/vercel-ui-sdk.md): faqat `@ui-sdk/*` da qayta yozilgan saytlarnigina ko'radi (`Expo` va oddiy HTML'da ishlamaydi).
 - **🎨 UI/UX Dizayn, Landing Page va Animatsiya:**
-  - ✅ Kundalik App / Web / Mobil UI: [**impeccable**](reviews/ui-ux/impeccable.md) + [**mobile-native**](reviews/mobile/mobile-native.md) + [**animate-expo**](reviews/mobile/animate-expo.md) (`APCA` kontrast + `60/120fps` UI-thread animatsiya).
+  - ✅ Kundalik App / Web / Mobil UI: [**impeccable**](reviews/ui-ux/impeccable.md) + [**ui-microinteractions**](reviews/ui-ux/ui-microinteractions.md) + [**mobile-native**](reviews/mobile/mobile-native.md) + [**animate-expo**](reviews/mobile/animate-expo.md) (`APCA` kontrast + `60/120fps` UI-thread animatsiya).
   - 👍 Noldan Landing Page / Promo-sayt kerak bo'lganda (`-p` / `/hallmark`): [**Hallmark v2**](reviews/web/hallmark.md) (`50` ta tayyor mavzu, `755` ta real foto, `capture.mjs` va `sloplint --before/--kept` — bu qismlar `impeccable` da yo'q; [**taste-skill v2.5**](reviews/web/taste-skill.md) dan ham ustun).
   - 🔄 Muqobillar: [**unslop**](reviews/ui-ux/unslop.md) va [**animate**](reviews/ui-ux/animate.md) (faqat Web, auto-trigger urishadi) · [**break-ui**](reviews/ui-ux/break-ui.md) (buzib ko'rsatib, tuzatmay to'xtaydi) · [**make-interfaces-feel-better**](reviews/ui-ux/make-interfaces-feel-better.md) (4 jadval token yeydi).
 - **🏗️ Reja, YAGNI, Qisqa Javob va Multi-Agent Ishlash:**
@@ -550,10 +555,10 @@ Yuqoridagi barcha sinovlar va raqamlarning 7 yo'nalish bo'yicha to'liq qiyosiy j
 ---
 
 <details>
-<summary>Global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code> va <code>rea</code> skillarini ulash</summary>
+<summary>Global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code> va <code>ui-microinteractions</code> skillarini ulash</summary>
 
 ```bash
-skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -g && skillshare sync -g
+skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -g && skillshare sync -g
 ```
 
 </details>

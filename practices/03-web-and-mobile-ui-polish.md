@@ -4,7 +4,7 @@
 
 ⬅️ [Practices Mundarijasiga qaytish](README.md)
 
-- **Birlashtiriladigan vositalar:** [**impeccable**](../reviews/ui-ux/impeccable.md) + [**mobile-native**](../reviews/mobile/mobile-native.md) + [**animate-expo**](../reviews/mobile/animate-expo.md) + [**asset-diet**](../reviews/developer-tools/assetdiet.md) + [**agent-desktop**](../reviews/developer-tools/agent-desktop.md)
+- **Birlashtiriladigan vositalar:** [**impeccable**](../reviews/ui-ux/impeccable.md) + [**ui-microinteractions**](../reviews/ui-ux/ui-microinteractions.md) + [**mobile-native**](../reviews/mobile/mobile-native.md) + [**animate-expo**](../reviews/mobile/animate-expo.md) + [**asset-diet**](../reviews/developer-tools/assetdiet.md) + [**agent-desktop**](../reviews/developer-tools/agent-desktop.md)
 - **Qo'llaniladigan loyihalar:** Funksional veb-ilovalar, admin panellar, Telegram Mini App / PWA va Expo / React Native ekranlari.
 
 ---
@@ -26,7 +26,9 @@ Bitta UI skillning o'zi barcha qatlamlarni yopa olmaydi:
   - **`clarify`:** Tugma, forma va xato xabarlarini qisqa va tushunarli qilish;
   - **`harden`:** Uzun ismlar (`3 line clamp`), `0` ma'lumot (`empty state`), sekin internet va xato holatlarida ekran buzilmasligini ta'minlash.
 
-### 2) Platformaga xos sezgi (`mobile-native` vs `animate-expo`)
+### 2) Platformaga xos sezgi va Taktil Mikro-interaksiya (`ui-microinteractions`, `mobile-native`, `animate-expo`)
+- **Taktil qatlam (`impeccable` + `ui-microinteractions`):**
+  - Vizual iyerarxiya tayyor bo'lgach, `ui-microinteractions` darhol teginish reaksiyasi (`onPressIn` / `:active`), sirpanuvchi tab pill'lari, `tabular-nums` hisoblagichlar, uziluvchan spring'lar, trigger-nuqtasidan ochiluvchi menyular, konsentrik burchaklar, inline toggle'lar va gesture swipe-back / detent sheet'larni (`animate-expo` va `mobile-native` runtime qoidalarini buzmasdan) qo'shadi.
 - **Agar loyiha Mobile Web / PWA / Mini App bo'lsa (`impeccable` + `mobile-native`):**
   - `100dvh/svh`, `env(safe-area-inset-*)` (Dynamic Island himoyasi), inputlarda `>=16px` (iOS avto-zoom'ni to'xtatish), `@media (hover: hover)` va `overscroll-behavior` avtomatik qo'llanadi.
 - **Agar loyiha Expo / React Native bo'lsa (`impeccable` + `animate-expo`):**

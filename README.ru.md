@@ -185,6 +185,11 @@
 
 </details>
 
+### 22. [ui-microinteractions](reviews/ru/ui-ux/ui-microinteractions.md) — Тактильные микро-анимации, нативное ощущение и полировка меню/настроек
+`✅ Использую` · **Качество:** `9.0/10` · **Частота нужды:** `8.0/10` · **Тип:** Skill ([ui-microinteractions](skills/ui-microinteractions/SKILL.md)) · **Дата:** С `2026-12-10`
+
+Добавляет на Web и в Expo / React Native мгновенный отклик по касанию (`onPressIn` / `:active`), скользящую пилюлю вкладок, счётчики `tabular-nums` без дрожания, жест swipe-back, detent-шторки, уровневые хаптики и аккуратные меню/настройки (концентрические радиусы, inline-переключатели): без конфликтов с [impeccable](reviews/ru/ui-ux/impeccable.md) и [animate-expo](reviews/ru/mobile/animate-expo.md), строгий pointer-gate для десктопа и обязательный `reduced-motion`.
+
 ---
 
 ## По направлениям
@@ -534,7 +539,7 @@ MCP-сервер для управления мобильными экранам
   - ✅ [**agent-desktop**](reviews/ru/developer-tools/agent-desktop.md): работает в фоне на любых готовых сайтах и программах macOS (`в ~5–10x` меньше токенов).
   - 🔄 [**vercel-labs/ui**](reviews/ru/web/vercel-ui-sdk.md): видит только сайты, переписанные на `@ui-sdk/*` (не поддерживает `Expo` и обычный HTML).
 - **🎨 UI/UX Дизайн, Лендинги и Анимации:**
-  - ✅ Повседневный App / Web / Mobile UI: [**impeccable**](reviews/ru/ui-ux/impeccable.md) + [**mobile-native**](reviews/ru/mobile/mobile-native.md) + [**animate-expo**](reviews/ru/mobile/animate-expo.md) (`APCA`-контраст + `60/120fps` UI-thread анимации).
+  - ✅ Повседневный App / Web / Mobile UI: [**impeccable**](reviews/ru/ui-ux/impeccable.md) + [**ui-microinteractions**](reviews/ru/ui-ux/ui-microinteractions.md) + [**mobile-native**](reviews/ru/mobile/mobile-native.md) + [**animate-expo**](reviews/ru/mobile/animate-expo.md) (`APCA`-контраст + `60/120fps` UI-thread анимации).
   - 👍 Когда нужен промо-лендинг с нуля (`-p` / `/hallmark`): [**Hallmark v2**](reviews/ru/web/hallmark.md) (`50` готовых тем, `755` живых фото, `capture.mjs` и `sloplint --before/--kept` — этого нет в `impeccable`; также сильнее [**taste-skill v2.5**](reviews/ru/web/taste-skill.md)).
   - 🔄 Альтернативы: [**unslop**](reviews/ru/ui-ux/unslop.md) и [**animate**](reviews/ru/ui-ux/animate.md) (только Web, конфликт авто-триггеров) · [**break-ui**](reviews/ru/ui-ux/break-ui.md) (ломает без починки) · [**make-interfaces-feel-better**](reviews/ru/ui-ux/make-interfaces-feel-better.md) (простыни из 4 таблиц).
 - **🏗️ Планирование, YAGNI, Краткость и Мультиагенты:**
@@ -550,10 +555,10 @@ MCP-сервер для управления мобильными экранам
 ---
 
 <details>
-<summary>Подключить глобальные скиллы <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code> и <code>rea</code></summary>
+<summary>Подключить глобальные скиллы <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code> и <code>ui-microinteractions</code></summary>
 
 ```bash
-skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -g && skillshare sync -g
+skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -g && skillshare sync -g
 ```
 
 </details>

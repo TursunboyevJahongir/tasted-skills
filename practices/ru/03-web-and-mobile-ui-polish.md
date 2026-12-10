@@ -4,7 +4,7 @@
 
 ⬅️ [Вернуться к оглавлению практик](README.md)
 
-- **Связка инструментов:** [**impeccable**](../../reviews/ru/ui-ux/impeccable.md) + [**mobile-native**](../../reviews/ru/mobile/mobile-native.md) + [**animate-expo**](../../reviews/ru/mobile/animate-expo.md) + [**asset-diet**](../../reviews/ru/developer-tools/assetdiet.md) + [**agent-desktop**](../../reviews/ru/developer-tools/agent-desktop.md)
+- **Связка инструментов:** [**impeccable**](../../reviews/ru/ui-ux/impeccable.md) + [**ui-microinteractions**](../../reviews/ru/ui-ux/ui-microinteractions.md) + [**mobile-native**](../../reviews/ru/mobile/mobile-native.md) + [**animate-expo**](../../reviews/ru/mobile/animate-expo.md) + [**asset-diet**](../../reviews/ru/developer-tools/assetdiet.md) + [**agent-desktop**](../../reviews/ru/developer-tools/agent-desktop.md)
 - **Проекты:** Функциональные веб-приложения, админ-панели, Telegram Mini Apps / PWA и экраны Expo / React Native.
 
 ---
@@ -26,7 +26,9 @@
   - **`clarify`:** Делают подписи кнопок, формы и сообщения об ошибках короткими и понятными;
   - **`harden`:** Проверяют длинные строки (`line-clamp`), пустые состояния (`empty state`), медленную сеть и восстановление после ошибок.
 
-### 2) Нативное поведение платформы (`mobile-native` vs `animate-expo`)
+### 2) Нативное поведение платформы и тактильные микро-взаимодействия (`ui-microinteractions`, `mobile-native`, `animate-expo`)
+- **Тактильный слой (`impeccable` + `ui-microinteractions`):**
+  - Когда визуальная иерархия уже выстроена, `ui-microinteractions` добавляет мгновенный отклик по касанию, скользящие индикаторы вкладок, `tabular-nums` счётчики, прерываемые пружины, меню из точки триггера, концентрические скругления, inline-переключатели настроек и жест swipe-back / detent-шторки, строго соблюдая runtime-правила `animate-expo` и `mobile-native`.
 - **Для Mobile Web / PWA / Mini Apps (`impeccable` + `mobile-native`):**
   - Включает `100dvh/svh`, отступы `env(safe-area-inset-*)` под вырез/Dynamic Island, шрифт `>=16px` в инпутах (защита от авто-зума iOS Safari), `@media (hover: hover)` и `overscroll-behavior`.
 - **Для Expo / React Native (`impeccable` + `animate-expo`):**

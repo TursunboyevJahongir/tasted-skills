@@ -4,7 +4,7 @@
 
 ⬅️ [Back to Practices Table of Contents](README.md)
 
-- **Combined Tools:** [**impeccable**](../../reviews/en/ui-ux/impeccable.md) + [**mobile-native**](../../reviews/en/mobile/mobile-native.md) + [**animate-expo**](../../reviews/en/mobile/animate-expo.md) + [**asset-diet**](../../reviews/en/developer-tools/assetdiet.md) + [**agent-desktop**](../../reviews/en/developer-tools/agent-desktop.md)
+- **Combined Tools:** [**impeccable**](../../reviews/en/ui-ux/impeccable.md) + [**ui-microinteractions**](../../reviews/en/ui-ux/ui-microinteractions.md) + [**mobile-native**](../../reviews/en/mobile/mobile-native.md) + [**animate-expo**](../../reviews/en/mobile/animate-expo.md) + [**asset-diet**](../../reviews/en/developer-tools/assetdiet.md) + [**agent-desktop**](../../reviews/en/developer-tools/agent-desktop.md)
 - **Target Projects:** Functional web apps, admin panels, Telegram Mini Apps / PWAs, and Expo / React Native screens.
 
 ---
@@ -26,7 +26,9 @@ No single UI skill covers every layer of frontend quality:
   - **`clarify`:** Tighten labels, buttons, validation messages, and empty states;
   - **`harden`:** Stress-test long text (`line-clamp`), zero-data states, slow networks, and error recovery.
 
-### 2) Platform-Native Feel (`mobile-native` vs `animate-expo`)
+### 2) Platform-Native Feel & Tactile Microinteractions (`ui-microinteractions`, `mobile-native`, `animate-expo`)
+- **Tactile craft layer (`impeccable` + `ui-microinteractions`):**
+  - Once visual hierarchy is locked in, `ui-microinteractions` layers instant touch-down feedback, sliding tab pills, `tabular-nums` counters, interruptible springs, trigger-anchored menus, concentric corners, inline Settings toggles, and gesture swipe-back / detent sheets while honoring `animate-expo` and `mobile-native` runtime rules.
 - **For Mobile Web / PWA / Mini Apps (`impeccable` + `mobile-native`):**
   - Applies `100dvh/svh`, `env(safe-area-inset-*)` notch/Dynamic Island padding, `>=16px` inputs (preventing iOS Safari auto-zoom), `@media (hover: hover)`, and `overscroll-behavior`.
 - **For Expo / React Native (`impeccable` + `animate-expo`):**

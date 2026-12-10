@@ -185,6 +185,11 @@ Combines `Whisper` audio transcripts with extracted scene-change frames ([bsisdu
 
 </details>
 
+### 22. [ui-microinteractions](reviews/en/ui-ux/ui-microinteractions.md) — Tactile microinteractions, native mobile feel & refined menus/settings
+`✅ Using` · **Quality:** `9.0/10` · **How Often Needed:** `8.0/10` · **Type:** Skill ([ui-microinteractions](skills/ui-microinteractions/SKILL.md)) · **Date:** Since `2026-12-10`
+
+Adds instant touch-down feedback (`onPressIn` / `:active`), sliding tab pills, jitter-free `tabular-nums` counters, gesture-tracked swipe-back, detent bottom sheets, tiered haptics, and menu/settings craft (concentric radii, inline toggles) across Web and Expo / React Native: clean boundaries with [impeccable](reviews/en/ui-ux/impeccable.md) and [animate-expo](reviews/en/mobile/animate-expo.md), strict desktop pointer-gating, and mandatory `reduced-motion`.
+
 ---
 
 ## By Category
@@ -534,7 +539,7 @@ For the full 7-domain side-by-side benchmark tables, see: 👉 [**Open Full 7-Do
   - ✅ [**agent-desktop**](reviews/en/developer-tools/agent-desktop.md): drives any existing website and macOS app headlessly (`~5–10x` fewer tokens).
   - 🔄 [**vercel-labs/ui**](reviews/en/web/vercel-ui-sdk.md): works strictly on sites rewritten in `@ui-sdk/*` (no `Expo` or standard HTML support).
 - **🎨 UI/UX Design, Landing Pages & Motion:**
-  - ✅ Daily App / Web / Mobile UI: [**impeccable**](reviews/en/ui-ux/impeccable.md) + [**mobile-native**](reviews/en/mobile/mobile-native.md) + [**animate-expo**](reviews/en/mobile/animate-expo.md) (`APCA` contrast + `60/120fps` UI-thread motion).
+  - ✅ Daily App / Web / Mobile UI: [**impeccable**](reviews/en/ui-ux/impeccable.md) + [**ui-microinteractions**](reviews/en/ui-ux/ui-microinteractions.md) + [**mobile-native**](reviews/en/mobile/mobile-native.md) + [**animate-expo**](reviews/en/mobile/animate-expo.md) (`APCA` contrast + `60/120fps` UI-thread motion).
   - 👍 On-demand Greenfield Landing Pages (`-p` / `/hallmark`): [**Hallmark v2**](reviews/en/web/hallmark.md) (`50` browsable themes, `755` real photos, `capture.mjs`, and `sloplint --before/--kept` — capabilities `impeccable` does not bundle; also stronger than [**taste-skill v2.5**](reviews/en/web/taste-skill.md)).
   - 🔄 Alternatives: [**unslop**](reviews/en/ui-ux/unslop.md) & [**animate**](reviews/en/ui-ux/animate.md) (Web-only, trigger collisions) · [**break-ui**](reviews/en/ui-ux/break-ui.md) (breaks UI without fixing) · [**make-interfaces-feel-better**](reviews/en/ui-ux/make-interfaces-feel-better.md) (verbose 4-table reports).
 - **🏗️ Planning, YAGNI, Terse Output & Multi-Agent Orchestration:**
@@ -550,10 +555,10 @@ For the full 7-domain side-by-side benchmark tables, see: 👉 [**Open Full 7-Do
 ---
 
 <details>
-<summary>Install global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, and <code>rea</code> skills</summary>
+<summary>Install global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, and <code>ui-microinteractions</code> skills</summary>
 
 ```bash
-skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -g && skillshare sync -g
+skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -g && skillshare sync -g
 ```
 
 </details>
