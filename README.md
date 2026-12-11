@@ -294,6 +294,11 @@ Vercel Labs'ning g'oyasi qiziq (`8.0/10`), lekin *"skrinshotsiz 2x tez agent bos
 
 ### 📱 Mobile
 
+#### [expo-ota](reviews/mobile/expo-ota.md) — Expo / React Native ilovaga OTA: fix store'siz chiqadimi yoki to'liq build kerakmi, aniq hisoblab beradi
+`✅ Ishlatyapman` · **Sifat:** `8.5/10` · **Ishda kerak bo'lishi:** `4.0/10` · **Turi:** Skill + Node skripti ([expo-ota](skills/expo-ota/SKILL.md)) · **Sana:** `2026-12-12` dan
+
+Native loyiha fingerprint'ini oxirgi store build bilan solishtirib `OTA` yoki `FULL BUILD` deydi, relizlar orasidagi hotfix'ni review kutmasdan chiqaradi va yomon update'ni bir buyruqda qaytaradi. Commit qilinmagan fayl, lokal `.env` (`localhost` API) yoki noto'g'ri build bilan chiqarishni skript o'zi to'xtatadi; har chiqarish va rollback egasining ruxsati bilan.
+
 #### [swiftui-agent-skill](reviews/mobile/swiftui-agent-skill.md) — Sof Apple SwiftUI (`Widget`, `Live Activity`) qoidalari to'plami
 `👍 Yaxshi variant` · **Sifat:** `8.5/10` · **Ishda kerak bo'lishi:** `3.0/10` · **Turi:** Skill · **Sana:** `2026-11-16`<br>
 🔄 **Alternativi yaxshiroq *(Expo uchun)*:** [impeccable](reviews/ui-ux/impeccable.md) + [animate-expo](reviews/mobile/animate-expo.md)
@@ -555,10 +560,10 @@ Yuqoridagi barcha sinovlar va raqamlarning 7 yo'nalish bo'yicha to'liq qiyosiy j
 ---
 
 <details>
-<summary>Global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code> va <code>ui-microinteractions</code> skillarini ulash</summary>
+<summary>Global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, <code>ui-microinteractions</code> va <code>expo-ota</code> skillarini ulash</summary>
 
 ```bash
-skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -g && skillshare sync -g
+skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -s expo-ota -g && skillshare sync -g
 ```
 
 </details>

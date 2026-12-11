@@ -294,6 +294,11 @@ Interesting Vercel Labs concept (`8.0/10`), but its *"screenshot-free 2x faster 
 
 ### 📱 Mobile
 
+#### [expo-ota](reviews/en/mobile/expo-ota.md) — OTA for Expo / React Native: computes whether a fix can skip the store or needs a full build
+`✅ Using` · **Quality:** `8.5/10` · **How Often Needed:** `4.0/10` · **Type:** Skill + Node script ([expo-ota](skills/expo-ota/SKILL.md)) · **Date:** since `2026-12-12`
+
+Compares the native project fingerprint with the last store build and answers `OTA` or `FULL BUILD`, ships hotfixes between releases without waiting for review, and rolls back a bad update in one command. The script itself refuses to publish with uncommitted files, a local `.env` (`localhost` API) or the wrong build; every publish and rollback needs the owner's approval.
+
 #### [swiftui-agent-skill](reviews/en/mobile/swiftui-agent-skill.md) — Idiomatic Apple SwiftUI rules for native Widgets & Live Activities
 `👍 Good Option` · **Quality:** `8.5/10` · **How Often Needed:** `3.0/10` · **Type:** Skill · **Date:** `2026-11-16`<br>
 🔄 **Better Alternative *(for daily Expo)*:** [impeccable](reviews/en/ui-ux/impeccable.md) + [animate-expo](reviews/en/mobile/animate-expo.md)
@@ -555,10 +560,10 @@ For the full 7-domain side-by-side benchmark tables, see: 👉 [**Open Full 7-Do
 ---
 
 <details>
-<summary>Install global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, and <code>ui-microinteractions</code> skills</summary>
+<summary>Install global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, <code>ui-microinteractions</code>, and <code>expo-ota</code> skills</summary>
 
 ```bash
-skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -g && skillshare sync -g
+skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -s expo-ota -g && skillshare sync -g
 ```
 
 </details>

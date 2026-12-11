@@ -294,6 +294,11 @@
 
 ### 📱 Mobile
 
+#### [expo-ota](reviews/ru/mobile/expo-ota.md) — OTA для Expo / React Native: точно вычисляет, можно ли выпустить фикс без стора или нужна полная сборка
+`✅ Использую` · **Качество:** `8.5/10` · **Частота нужды:** `4.0/10` · **Тип:** Skill + Node-скрипт ([expo-ota](skills/expo-ota/SKILL.md)) · **Дата:** с `2026-12-12`
+
+Сравнивает fingerprint нативного проекта с последней сборкой в сторе и отвечает `OTA` или `FULL BUILD`, выпускает хотфиксы между релизами без ожидания ревью и откатывает плохое обновление одной командой. Скрипт сам не даёт опубликовать с незакоммиченными файлами, локальным `.env` (`localhost` API) или не той сборкой; каждая публикация и откат — только с разрешения владельца.
+
 #### [swiftui-agent-skill](reviews/ru/mobile/swiftui-agent-skill.md) — Правила чистого Apple SwiftUI для нативных виджетов и Live Activities
 `👍 Хороший вариант` · **Качество:** `8.5/10` · **Частота нужды:** `3.0/10` · **Тип:** Skill · **Дата:** `2026-11-16`<br>
 🔄 **Есть альтернатива получше *(для Expo)*:** [impeccable](reviews/ru/ui-ux/impeccable.md) + [animate-expo](reviews/ru/mobile/animate-expo.md)
@@ -555,10 +560,10 @@ MCP-сервер для управления мобильными экранам
 ---
 
 <details>
-<summary>Подключить глобальные скиллы <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code> и <code>ui-microinteractions</code></summary>
+<summary>Подключить глобальные скиллы <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, <code>ui-microinteractions</code> и <code>expo-ota</code></summary>
 
 ```bash
-skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -g && skillshare sync -g
+skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -s expo-ota -g && skillshare sync -g
 ```
 
 </details>
