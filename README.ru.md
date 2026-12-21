@@ -256,6 +256,11 @@
 
 ### 🌐 Web
 
+#### [seo-geo-aeo](reviews/ru/web/seo-geo-aeo.md) — Лёгкий скилл по SEO, AI-поиску и готовности к ИИ-агентам по официальному гайду Google
+`✅ Использую` · **Качество:** `9.0/10` · **Частота нужды:** `5.5/10` · **Тип:** Skill ([seo-geo-aeo](skills/seo-geo-aeo/SKILL.md)) · **Дата:** с `2026-12-21`
+
+Объединяет техническое SEO, мультиязычный `hreflang`, актуальный JSON-LD (с учётом закрытых расширенных результатов `FAQPage`), антиспам-правила для ИИ-контента (*Scaled Content Abuse*), разделение поисковых и обучающих ботов (`OAI-SearchBot` vs `GPTBot`, `Googlebot` vs `Google-Extended`) и готовность к браузерным ИИ-агентам для Google Поиска (*AI Overviews / AI Mode*), ChatGPT Search, Perplexity и Claude Search в `~266` строках чистого Markdown (`skillshare audit`: `0` замечаний).
+
 #### [Hallmark v2](reviews/ru/web/hallmark.md) — Мощная дизайн-система для создания лендингов с нуля и редизайна без потери ссылок/форм
 `👍 Хороший вариант` · **Качество:** `9.0/10` · **Частота нужды:** `4.5/10` · **Тип:** Skill + `sloplint` CLI (50 тем) · **Дата:** `2026-11-17`
 
@@ -560,10 +565,10 @@ MCP-сервер для управления мобильными экранам
 ---
 
 <details>
-<summary>Подключить глобальные скиллы <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, <code>ui-microinteractions</code> и <code>expo-ota</code></summary>
+<summary>Подключить глобальные скиллы <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, <code>ui-microinteractions</code>, <code>expo-ota</code> и <code>seo-geo-aeo</code></summary>
 
 ```bash
-skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -s expo-ota -g && skillshare sync -g
+skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -s expo-ota -s seo-geo-aeo -g && skillshare sync -g
 ```
 
 </details>

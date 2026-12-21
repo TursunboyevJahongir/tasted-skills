@@ -256,6 +256,11 @@ Great fit when your own app backend needs high-volume customer chat, translation
 
 ### 🌐 Web
 
+#### [seo-geo-aeo](reviews/en/web/seo-geo-aeo.md) — Lean SEO, AI-Search & Agent-Readiness skill aligned with Google's official AI guide
+`✅ Using` · **Quality:** `9.0/10` · **How Often Needed:** `5.5/10` · **Type:** Skill ([seo-geo-aeo](skills/seo-geo-aeo/SKILL.md)) · **Date:** since `2026-12-21`
+
+Covers technical SEO, multilingual `hreflang`, current JSON-LD (accounting for retired `FAQPage` rich results), anti-spam AI-content guardrails (*Scaled Content Abuse*), verified search vs. training crawler separation (`OAI-SearchBot` vs. `GPTBot`, `Googlebot` vs. `Google-Extended`), and AI browser-agent readiness across Google Search (*AI Overviews / AI Mode*), ChatGPT Search, Perplexity, and Claude Search in `~266` lines of pure Markdown (`skillshare audit`: `0` findings).
+
 #### [Hallmark v2](reviews/en/web/hallmark.md) — Top engine for building greenfield Landing Pages & lossless full-page Redesigns
 `👍 Good Option` · **Quality:** `9.0/10` · **How Often Needed:** `4.5/10` · **Type:** Skill + `sloplint` CLI (50 themes) · **Date:** `2026-11-17`
 
@@ -560,10 +565,10 @@ For the full 7-domain side-by-side benchmark tables, see: 👉 [**Open Full 7-Do
 ---
 
 <details>
-<summary>Install global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, <code>ui-microinteractions</code>, and <code>expo-ota</code> skills</summary>
+<summary>Install global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, <code>ui-microinteractions</code>, <code>expo-ota</code>, and <code>seo-geo-aeo</code> skills</summary>
 
 ```bash
-skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -s expo-ota -g && skillshare sync -g
+skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -s expo-ota -s seo-geo-aeo -g && skillshare sync -g
 ```
 
 </details>

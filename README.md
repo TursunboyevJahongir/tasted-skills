@@ -256,6 +256,11 @@ O'z loyihangiz ichida mijozlar uchun ommaviy AI-chat, hujjat/rasm o'qish (`OCR`)
 
 ### 🌐 Web
 
+#### [seo-geo-aeo](reviews/web/seo-geo-aeo.md) — Google'ning rasmiy AI qo'llanmasiga mos yengil SEO, AI-Search va Agent tayyorligi skilli
+`✅ Ishlatyapman` · **Sifat:** `9.0/10` · **Ishda kerak bo'lishi:** `5.5/10` · **Turi:** Skill ([seo-geo-aeo](skills/seo-geo-aeo/SKILL.md)) · **Sana:** `2026-12-21` dan
+
+Google Search (*AI Overviews / AI Mode*), ChatGPT Search, Perplexity va Claude Search uchun texnik SEO, `hreflang`, yangilangan JSON-LD (`FAQPage` rich-result yopilganini hisobga olgan), AI-spam (*Scaled Content Abuse*) himoyasi, qidiruv vs training botlari farqi (`OAI-SearchBot` vs `GPTBot`, `Googlebot` vs `Google-Extended`) va AI-agent tayyorligini bitta ixcham `~266` qatorli skillda jamlaydi (`skillshare audit`: `0` ogohlantirish).
+
 #### [Hallmark v2](reviews/web/hallmark.md) — Noldan yangi Landing Page qurish va veb-sahifalarni yo'qotishsiz Redesign qilish tizimi
 `👍 Yaxshi variant` · **Sifat:** `9.0/10` · **Ishda kerak bo'lishi:** `4.5/10` · **Turi:** Skill + `sloplint` CLI (50 ta mavzu) · **Sana:** `2026-11-17`
 
@@ -560,10 +565,10 @@ Yuqoridagi barcha sinovlar va raqamlarning 7 yo'nalish bo'yicha to'liq qiyosiy j
 ---
 
 <details>
-<summary>Global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, <code>ui-microinteractions</code> va <code>expo-ota</code> skillarini ulash</summary>
+<summary>Global <code>tasted-skills</code>, <code>hacker-test</code>, <code>asset-diet</code>, <code>rea</code>, <code>ui-microinteractions</code>, <code>expo-ota</code> va <code>seo-geo-aeo</code> skillarini ulash</summary>
 
 ```bash
-skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -s expo-ota -g && skillshare sync -g
+skillshare install TursunboyevJahongir/tasted-skills -s tasted-skills -s hacker-test -s asset-diet -s rea -s ui-microinteractions -s expo-ota -s seo-geo-aeo -g && skillshare sync -g
 ```
 
 </details>
